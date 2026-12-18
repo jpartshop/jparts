@@ -71,8 +71,13 @@ h1{font-size:clamp(38px,10vw,55px);margin:14px 0}h1 br{display:none}h1 i{width:9
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 h1 i{vertical-align:baseline;line-height:0;overflow:hidden;transform:translateY(-.15rem)}
 
-.makers{display:grid;grid-template-columns:repeat(3,1fr);background:#dfe6ee;gap:1px;border:1px solid #dfe6ee;border-radius:18px;overflow:hidden;box-shadow:0 15px 42px #1734530c}
-.makers div{background:#fff;display:grid;justify-items:center;align-content:center;gap:9px;font:800 clamp(11px,1.06vw,15px) Arial;letter-spacing:.04em;height:clamp(112px,10vw,146px)}
-.makers svg{width:72%;height:clamp(52px,4.8vw,70px)}
 .notice{text-align:center;padding:15px;font-size:13px}
-@media(max-width:760px){.makers{order:-1;width:min(100%,450px)}.makers div{height:clamp(78px,22vw,105px);font-size:clamp(10px,2.65vw,13px);gap:6px}.makers svg{height:clamp(39px,11vw,52px)}}
+
+.brand-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;background:#fff;border:1px solid #e0e6ed;border-radius:16px;overflow:hidden;box-shadow:0 10px 32px #17345308}
+.brand-grid span{position:relative;overflow:hidden;aspect-ratio:1.65}
+.brand-grid span::before{content:"";position:absolute;top:50%;left:var(--x);width:300%;aspect-ratio:1;background:url("brands.png") center/contain no-repeat;transform:translateY(var(--y))}
+.brand-grid span:not(:nth-child(3n)){border-right:1px solid #edf0f4}
+.brand-grid span:nth-child(n+4){border-top:1px solid #edf0f4}
+@media(max-width:950px) and (min-width:761px){#service .grid{grid-template-columns:1fr;gap:30px}}
+@media(max-width:760px){.brand-grid{order:-1;max-width:550px}}
+@media(max-width:530px){.brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brand-grid span{aspect-ratio:2.3}.brand-grid span:nth-child(n){border:0;box-shadow:inset 0 0 0 1px #f2f4f7}.brand-grid span:last-child{grid-column:1/-1;width:50%;justify-self:center}}
