@@ -80,4 +80,3 @@ h1 i{vertical-align:baseline;line-height:0;overflow:hidden;transform:translateY(
 .brand-grid span:nth-child(n+4){border-top:1px solid #edf0f4}
 @media(max-width:950px) and (min-width:761px){#service .grid{grid-template-columns:1fr;gap:30px}}
 @media(max-width:760px){.brand-grid{order:-1;max-width:550px}}
-@media(max-width:530px){.brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brand-grid span{aspect-ratio:2.3}.brand-grid span:nth-child(n){border:0;box-shadow:inset 0 0 0 1px #f2f4f7}.brand-grid span:last-child{grid-column:1/-1;width:50%;justify-self:center}}
